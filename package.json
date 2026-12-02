@@ -1,0 +1,28 @@
+{
+  "name": "erp-project",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run dev --prefix server",
+    "client": "vite",
+    "build": "vite build",
+    "start": "node server/src/server.js",
+    "db:init": "node server/src/models/init-db.js",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "firebase": "^13.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

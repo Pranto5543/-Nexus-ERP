@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Firebase service-account keys (private! never commit)
+serviceAccountKey*.json
+*firebase-adminsdk*.json
